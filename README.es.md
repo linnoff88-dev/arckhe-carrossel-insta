@@ -1,8 +1,8 @@
 # carrossel-insta
 
-[![Carrossel Insta](guia/assets/banner-es.jpg)](https://inematds.github.io/carrossel-insta/guia/es/)
+[![Carrossel Insta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-insta/guia/es/)
 
-[Guía](https://inematds.github.io/carrossel-insta/guia/es/) · [English](README.en.md) · [Español](README.es.md) · [Playbook](PLAYBOOK.md)
+[Guía](https://linnoff88-dev.github.io/arckhe-carrossel-insta/guia/es/) · [English](README.en.md) · [Español](README.es.md) · [Playbook](PLAYBOOK.md)
 
 ## Qué es
 
